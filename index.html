@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Billiard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Booking Meja Billiard</h1>
+    </header>
+    <main>
+        <section id="table-list">
+            <h2>Daftar Meja</h2>
+            <div id="tables">
+                <div class="table available">
+                    <p>Meja 1</p>
+                    <p>Tersedia</p>
+                    <a href="payment.html">
+                    <button class="booking-btn">Booking</button>
+                </a>
+                </div>
+                <div class="table occupied">
+                    <p>Meja 2</p>
+                    <p>Full sampai 14:00</p>
+                    <button class="booking-btn">Booking</button>
+                </div>
+                <div class="table available">
+                    <p>Meja 3</p>
+                    <p>Tersedia</p>
+                    <a href="payment.html">
+                    <button class="booking-btn">Booking</button>
+                </a>
+                </div>
+                <div class="table occupied">
+                    <p>Meja 4</p>
+                    <p>Full sampai 16:00</p>
+                    <button class="booking-btn">Booking</button>
+                </div>
+                <div class="table available">
+                    <p>Meja 5</p>
+                    <p>Tersedia</p>
+                    <a href="payment.html">
+                    <button class="booking-btn">Booking</button>
+                    </a>
+                </div>
+                <div class="table occupied">
+                    <p>Meja 6</p>
+                    <p>Full sampai 18:00</p>
+                    <button class="booking-btn">Booking</button>
+                </div>
+                <div class="table available">
+                    <p>Meja 7</p>
+                    <p>Tersedia</p>
+                    <a href="payment.html">
+                    <button class="booking-btn">Booking</button>
+                    </a>
+                </div>
+                <div class="table occupied">
+                    <p>Meja 8</p>
+                    <p>Full sampai 20:00</p>
+                    <button class="booking-btn">Booking</button>
+                </div>
+            </div>
+        </section>
+        <section id="payment" style="display: none;">
+            <h2>Pembayaran QRIS</h2>
+            <button id="back-btn">Kembali</button>
+            <form id="payment-form">
+                <label for="pay-name">Nama:</label>
+                <input type="text" id="pay-name" required>
+                <label for="pay-email">Email:</label>
+                <input type="email" id="pay-email" required>
+                <label for="pay-time">Jam:</label>
+                <select id="pay-time" required>
+                    <option value="">Pilih Jam</option>
+                    <option value="10:00-12:00">10:00 - 12:00</option>
+                    <option value="12:00-14:00">12:00 - 14:00</option>
+                    <option value="14:00-16:00">14:00 - 16:00</option>
+                    <option value="16:00-18:00">16:00 - 18:00</option>
+                    <option value="18:00-20:00">18:00 - 20:00</option>
+                </select>
+            </form>
+            <p>Scan QRIS berikut untuk DP/Lunas:</p>
+            <img src="https://via.placeholder.com/200x200?text=QRIS+Code" alt="QRIS Code">
+            <button id="pay-btn">Simulasi Pembayaran Selesai</button>
+        </section>
+        <section id="receipt" style="display: none;">
+            <h2>Struk Pembelian</h2>
+            <div id="receipt-content"></div>
+            <p>Struk telah dikirim ke email Anda.</p>
+            <a id="whatsapp-link" href="#" target="_blank">Kirim SS Struk ke Admin WA</a>
+        </section>
+        <div id="popup" class="modal" style="display:none;">
+            <div class="modal-content">
+                <p id="popup-message"></p>
+                <button onclick="closePopup()">OK</button>
+            </div>
+        </div>
+        <div id="content"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

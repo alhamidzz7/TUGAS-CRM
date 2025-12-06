@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran Billiard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pembayaran Meja Billiard</h1>
+    </header>
+    <main>
+        <section id="payment" style="display: block;">
+            <h2>Pembayaran QRIS</h2>
+            <a href="index.html">
+            <button id="back-btn">Kembali</button>
+            </a>
+            <form id="payment-form">
+                <label for="pay-name">Nama:</label>
+                <input type="text" id="pay-name" required>
+                <label for="pay-email">Email:</label>
+                <input type="email" id="pay-email" required>
+                <label for="pay-time">Jam:</label>
+                <select id="pay-time" required>
+                    <option value="">Pilih Jam</option>
+                    <option value="10:00-12:00">10:00 - 12:00</option>
+                    <option value="12:00-14:00">12:00 - 14:00</option>
+                    <option value="14:00-16:00">14:00 - 16:00</option>
+                    <option value="16:00-18:00">16:00 - 18:00</option>
+                    <option value="18:00-20:00">18:00 - 20:00</option>
+                </select>
+            </form>
+            <p>Scan QRIS berikut untuk DP/Lunas:</p>
+            <img src="https://via.placeholder.com/200x200?text=QRIS+Code" alt="QRIS Code">
+            <button id="pay-btn">Pembayaran Selesai</button>
+        </section>
+        <section id="receipt" style="display: none;">
+            <h2>Struk Pembelian</h2>
+            <div id="receipt-content"></div>
+            <p>Struk telah dikirim ke email Anda.</p>
+            <a id="whatsapp-link" href="#" target="_blank">Kirim SS Struk ke Admin WA</a>
+        </section>
+        <div id="popup" class="modal" style="display:none;">
+            <div class="modal-content">
+                <p id="popup-message"></p>
+                <button onclick="closePopup()">OK</button>
+            </div>
+        </div>
+    </main>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
